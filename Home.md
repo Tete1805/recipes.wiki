@@ -1,7 +1,7 @@
 Bienvenue sur le wiki de Recipes !
 
 Je jette pêle-mèle des infos ici (plus pour moi que pour les autres pour l'instant).
-Plus tard, je rangerai ça dans une partie [[Install]], une partie [[About]] et autres...
+Plus tard, je rangerai ça dans une partie [[Install]], une partie [[About]], une partie [[Contribute]] et autres...
 
 Le site tourne sur Express (lien) et nécessite donc Node.js (lien).
 Le site a besoin d'une base de données pour fonctionner, j'ai choisi MongoDB (lien) à l'époque pour tester avec Mongoose (lien).
